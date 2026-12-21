@@ -1,0 +1,4 @@
+bleak
+PySide6
+python-dateutil
+tzdata

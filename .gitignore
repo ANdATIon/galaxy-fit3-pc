@@ -1,0 +1,14 @@
+# Kişisel veriler
+health_data/
+*.ics
+takvim_durumu.json
+cihaz_secimi.json
+ayarlar.json
+gatt.txt
+*.tmp
+
+# Üretilen / indirilen
+__pycache__/
+*.pyc
+.venv/
+gadgetbridge/
